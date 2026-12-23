@@ -54,3 +54,38 @@ a:focus-visible, button:focus-visible, #panel:focus-visible { outline: 3px solid
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .button:hover, .button:active, .tabs button:hover, .tabs button:active, .product:hover { transform: none; }
 }
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 24px 0;
+}
+
+.feature-card {
+  display: block;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+}
+
+.feature-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.feature-card span {
+  display: block;
+  padding: 14px 18px;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
