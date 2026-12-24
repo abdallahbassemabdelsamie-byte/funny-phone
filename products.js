@@ -33,9 +33,14 @@ const allProducts = [
     image: "images/g102 mouse.jpg",
   },
 ];
-
-const currentPage = document.body.dataset.catalog || "home";
-
-const products = allProducts.filter(
-  (product) => (product.page || "home") === currentPage
-);
+const playstationProducts = [
+  {
+    name: "DualSense Controller",
+    description: "Wireless controller for PS5",
+    price: 4900,
+    category: "Controllers",
+    image: "images/ps5 controller.jpg",
+  },
+];
+const isPlayStationPage = document.body.dataset.catalog === "playstation";
+const products = isPlayStationPage ? playstationProducts : allProducts;
