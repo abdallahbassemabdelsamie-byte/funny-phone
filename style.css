@@ -97,3 +97,39 @@ a:focus-visible, button:focus-visible, #panel:focus-visible { outline: 3px solid
 .feature-card:hover {
   transform: scale(1.05);
 }
+.about-page {
+  padding: 28px 0 56px;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  margin-top: 28px;
+}
+
+.about-copy p {
+  margin: 12px 0;
+}
+
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.about-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+@media (max-width: 700px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
