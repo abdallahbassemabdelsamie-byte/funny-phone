@@ -89,3 +89,11 @@ a:focus-visible, button:focus-visible, #panel:focus-visible { outline: 3px solid
     grid-template-columns: 1fr;
   }
 }
+.feature-card {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+}
