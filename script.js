@@ -1,4 +1,6 @@
-const categories = ["Mice", "Keyboards", "Headsets", "Mousepads", "Accessories"];
+const categories = isPlayStationPage
+  ? ["Controllers", "Games", "Consoles", "Accessories"]
+  : ["Mice", "Keyboards", "Headsets", "Mousepads", "Accessories"];
 const optional = "Phones & Accessories"; // its tab appears only when a product uses it
 const list = (typeof products !== "undefined" && Array.isArray(products) ? products : []).filter((p) => {
   const ok = p && p.name && Number.isFinite(p.price);
