@@ -4,61 +4,124 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Us | Funny Phone</title>
+  <meta name="description" content="Visit Funny Phone, a gaming gear and phone accessories shop in El Kawther, Hurghada.">
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .shop-about {
+      padding: 24px 0 56px;
+    }
+
+    .shop-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: clamp(24px, 5vw, 56px);
+      margin-top: 28px;
+    }
+
+    .shop-intro h1 {
+      max-width: none;
+      margin-bottom: 16px;
+    }
+
+    .shop-intro p {
+      max-width: 52ch;
+      margin: 0 0 14px;
+    }
+
+    .shop-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+    }
+
+    .shop-visit {
+      margin-top: 24px;
+      padding: 20px;
+      border-radius: 14px;
+      background: var(--mist, #f3f5fa);
+    }
+
+    .shop-visit h2 {
+      margin: 0 0 8px;
+    }
+
+    .shop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .shop-gear {
+      margin-top: 40px;
+    }
+
+    @media (max-width: 700px) {
+      .shop-intro,
+      .shop-gear .feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<main class="wrap about-page">
-  <section class="hero">
-    <div class="wrap">
+  <main class="wrap shop-about">
+    <a class="button" href="index.html">← Back to home</a>
+
+    <section class="shop-intro" aria-labelledby="about-title">
       <div>
-        <h1>Gaming Gear &amp; Tech in Hurghada</h1>
-        <p>Mice, keyboards, headsets and more in El Kawther.</p>
+        <h1 id="about-title">About Funny Phone</h1>
+
+        <p>
+          We’re a gaming gear and phone accessories shop in El Kawther,
+          Hurghada. You’ll find gaming mice, keyboards, headsets, PlayStation
+          gear, and everyday phone accessories.
+        </p>
+
+        <p>
+          Looking for a specific item? Ask us on WhatsApp from any product
+          card, or stop by and tell us what you’re looking for.
+        </p>
+
+        <div class="shop-visit">
+          <h2>Visit the shop</h2>
+          <address>
+            El Kawther, Touristic Villages, Hurghada 1<br>
+            Red Sea Governorate 84511, Egypt
+          </address>
+
+          <div class="shop-actions">
+            <a class="button primary" href="tel:+201030808892">Call the shop</a>
+            <a class="button" href="https://www.facebook.com/FunnyPhoneHurghada">
+              Facebook
+            </a>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
-  <nav class="wrap feature-grid" aria-label="Explore Funny Phone">
-  <a class="feature-card" href="playstation.html">
-    <img src="images/playstationgear.jpg" alt="">
-    <span>Playstation Gears</span>
-  </a>
 
-  <a class="feature-card" href="index.html">
-    <img src="images/pcgear.jpg" alt="">
-    <span>PC Gear</span>
-  </a>
-</nav>
+      <img class="shop-photo" src="images/about%20us.jpg"
+           alt="The Funny Phone shop in Hurghada">
+    </section>
 
-  <div class="about-layout">
-    <div class="about-copy">
-      <h1>About Funny Phone</h1>
+    <section class="shop-gear" aria-labelledby="gear-title">
+      <h2 id="gear-title">Browse our gear</h2>
 
-      <p>
-        We’re a local gaming gear and phone accessories shop in El Kawther,
-        Hurghada. You’ll find gaming mice, keyboards, headsets, PlayStation
-        gear, and everyday phone accessories.
-      </p>
-
-      <p>
-        Looking for something specific? Use the WhatsApp button on a product
-        card to ask what’s in stock, or stop by and tell us what you’re looking for.
-      </p>
-
-      <h2>Visit the shop</h2>
-      <address>
-        El Kawther, Touristic Villages, Hurghada 1,<br>
-        Red Sea Governorate 84511, Egypt
-      </address>
-
-      <div class="about-links">
-        <a class="button primary" href="tel:+201030808892">Call the shop</a>
-        <a class="button" href="https://www.facebook.com/FunnyPhoneHurghada">
-          Facebook
+      <nav class="feature-grid" aria-label="Shop categories">
+        <a class="feature-card" href="playstation.html">
+          <img src="images/playstationgear.jpg" alt="" loading="lazy">
+          <span>PlayStation Gear</span>
         </a>
-      </div>
-    </div>
 
-    <img class="about-photo" src="images/about us.jpg" alt="The Funny Phone shop in Hurghada">
-  </div>
-</main>
+        <a class="feature-card" href="index.html#products">
+          <img src="images/pcgear.jpg" alt="" loading="lazy">
+          <span>PC Gear</span>
+        </a>
+      </nav>
+    </section>
+  </main>
 </body>
 </html>
