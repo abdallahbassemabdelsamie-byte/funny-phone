@@ -17,7 +17,7 @@
 // Leave it empty to hide the WhatsApp buttons.
 const WHATSAPP_NUMBER = "201080349037";
 
-const products = [
+const allProducts = [
 {
   name: "Redragon K552 Mechanical Keyboard",
   description: "Compact wired mechanical keyboard for gaming.",
@@ -33,3 +33,9 @@ const products = [
     image: "images/g102 mouse.jpg",
   },
 ];
+
+const currentPage = document.body.dataset.catalog || "home";
+
+const products = allProducts.filter(
+  (product) => (product.page || "home") === currentPage
+);
